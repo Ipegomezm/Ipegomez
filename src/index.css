@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom Range Slider Styles */
+input[type='range'] {
+  @apply h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-gray-200;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  @apply h-4 w-4 appearance-none rounded-full bg-[#1A1A1A] border-2 border-white shadow-sm ring-offset-white transition-all active:scale-110;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(26, 26, 26, 0.1);
+}
